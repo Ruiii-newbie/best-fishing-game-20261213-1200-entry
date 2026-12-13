@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lantern Tide — Night Market Fishing</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="wrap">
+<header>
+<div><h1>🏮 Lantern Tide</h1><p>Night Market Fishing · cast, read the tension, land the lantern fish</p></div>
+<div id="hudTop">
+<span class="pill">🪙 <b id="coins">120</b> coins</span>
+<span class="pill">🕐 <b id="clock">18:40</b> <span id="phase">Dusk</span></span>
+<span class="pill">📍 <b id="spotName">Lantern Pier</b></span>
+<span class="pill">🎣 <b id="rodName">Bamboo Rod</b></span>
+</div></header>
+<main>
+<section id="stageBox">
+<canvas id="cv" width="960" height="560"></canvas>
+<div id="banner"></div>
+<div id="catchCard" class="hidden"></div>
+<div id="help" class="hidden"><h2>How to play</h2>
+<p><b>Hold SPACE / mouse</b> to charge cast, release to cast. Wait for <b>!</b> then press SPACE to hook.</p>
+<p>During the fight: <b>hold</b> to reel, <b>release</b> when tension is in the red. Keep the fish in the green zone — do not mash.</p>
+<p>Keys: <b>1/2/3</b> spots · <b>S</b> shop · <b>L</b> log · <b>P</b> pause · <b>H</b> help · <b>M</b> mute</p>
+<p>Spots &amp; time change species. Complete market quests before the day timer ends.</p>
+<button id="closeHelp">Back to fishing</button></div>
+<div id="meters">
+<div class="meter"><label>Cast power</label><div class="bar"><i id="powerBar"></i></div></div>
+<div class="meter"><label>Line tension — reel in green, release in red</label><div class="bar tension"><i id="tensionBar"></i><em class="zone"></em></div></div>
+<div class="meter"><label>Fish stamina</label><div class="bar"><i id="stamBar"></i></div></div>
+</div>
+<div id="controls">
+<button id="castBtn">🎣 Hold to cast</button>
+<button data-spot="0">1 Pier</button><button data-spot="1">2 Reef</button><button data-spot="2">3 Deep</button>
+<button id="shopBtn">🛒 Shop (S)</button><button id="logBtn">📒 Log (L)</button>
+<button id="pauseBtn">⏸ Pause</button><button id="helpBtn">? Help</button>
+</div>
+<p id="msg">Fish shadows are circling the lantern light. Hold SPACE to cast toward them.</p>
+</section>
+<aside>
+<div class="panel" id="questPanel"><h3>📜 Market quest</h3><div id="questText"></div>
+<div class="bar quest"><i id="questBar"></i></div><div id="dayBarWrap"><label>Day timer</label><div class="bar"><i id="dayBar"></i></div></div></div>
+<div class="panel" id="invPanel"><h3>🎒 Inventory</h3><div id="inv"></div></div>
+<div class="panel" id="logPanel"><h3>🐟 Catch log <span id="logCount"></span></h3><ul id="log"></ul></div>
+<div class="panel hidden" id="shopPanel"><h3>🛒 Night Market Shop</h3><div id="shop"></div>
+<button id="sellBtn">Sell all fish</button></div>
+<div class="panel"><h3>🌊 Spot guide</h3><ul class="guide">
+<li><b>Lantern Pier</b> — perch, lantern koi at dusk</li>
+<li><b>Coral Reef</b> — tang, puffer, ribbon eel</li>
+<li><b>Deep Channel</b> — moon tuna, stargazer, rare opah</li></ul></div>
+</aside>
+</main>
+<footer>Keyboard + mouse · 1/2/3 spots · S shop · L log · P pause · H help · M mute</footer>
+</div>
+<script src="js/audio.js"></script><script src="js/world.js"></script><script src="js/fish.js"></script>
+<script src="js/casting.js"></script><script src="js/shop.js"></script><script src="js/render.js"></script>
+<script src="js/game.js"></script>
+</body></html>
