@@ -4,12 +4,11 @@ A complete original fishing game: cast from a lantern-lit dock at dusk,
 read the line tension instead of mashing, and sell your catch at the
 night market.
 
-<!-- make.fun badges (finisher: verify exact badge format) -->
-![make.fun](https://make.fun/badge/best-fishing-game-20261213-1200)
-![make.fun entry](https://make.fun/badge/entry/best-fishing-game-20261213-1200)
-![make.fun bounty](https://make.fun/badge/bounty/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/Ruiii-newbie/best-fishing-game-20261213-1200-entry/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/Ruiii-newbie/best-fishing-game-20261213-1200-entry/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
-Bounty: https://make.fun/c/best-fishing-game-20261213-1200
+Bounty: https://make.fun/bounty/best-fishing-game-20261213-1200
 
 ## How to play
 
